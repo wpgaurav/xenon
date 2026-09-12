@@ -1,5 +1,11 @@
 /* Image block styles. Loaded only where an Image block renders. */
 
+/* A full-width image runs edge to edge, but its caption lines up with the
+   wide content column instead of touching the screen edge. */
+.wp-block-image.alignfull > figcaption {
+	padding-inline: max(var(--wp--style--root--padding-left, 1.25rem), calc((100% - var(--wp--style--global--wide-size)) / 2));
+}
+
 /* Flash: the frame brightens a touch on hover, like a strobe firing. */
 .wp-block-image.is-style-flash img {
 	transition: filter var(--wp--custom--transition);

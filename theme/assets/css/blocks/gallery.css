@@ -1,0 +1,12 @@
+/* A gallery's caption reads like every other caption in the theme: left
+   aligned, in the mono face, under the pictures. */
+.wp-block-gallery > .blocks-gallery-caption {
+	color: var(--wp--preset--color--contrast-2);
+	font-family: var(--wp--preset--font-family--fragment-mono);
+	font-size: var(--wp--preset--font-size--small);
+	text-align: left;
+}
+
+.wp-block-gallery.alignfull > .blocks-gallery-caption {
+	padding-inline: max(var(--wp--style--root--padding-left, 1.25rem), calc((100% - var(--wp--style--global--wide-size)) / 2));
+}

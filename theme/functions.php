@@ -175,6 +175,7 @@ function xenon_enqueue_block_styles() {
 	$blocks = array(
 		'core/button',
 		'core/details',
+		'core/gallery',
 		'core/group',
 		'core/image',
 		'core/list',
@@ -184,6 +185,7 @@ function xenon_enqueue_block_styles() {
 		'core/post-navigation-link',
 		'core/post-template',
 		'core/query-pagination',
+		'core/read-more',
 		'core/search',
 		'core/table',
 	);
@@ -291,6 +293,36 @@ function xenon_work_category_id() {
 	}
 
 	return 0;
+}
+
+/**
+ * Link to the work: the work category's archive, or the front page.
+ *
+ * @since 0.1.0
+ * @return string URL.
+ */
+function xenon_work_url() {
+	$work = xenon_work_category_id();
+	$link = $work ? get_category_link( $work ) : '';
+
+	return $link ? $link : home_url( '/' );
+}
+
+/**
+ * Link to the journal: the journal category, then the posts page, then home.
+ *
+ * @since 0.1.0
+ * @return string URL.
+ */
+function xenon_journal_url() {
+	$term = get_term_by( 'slug', 'journal', 'category' );
+	if ( $term && ! is_wp_error( $term ) ) {
+		return get_category_link( $term );
+	}
+
+	$posts_page = (int) get_option( 'page_for_posts' );
+
+	return $posts_page ? get_permalink( $posts_page ) : home_url( '/' );
 }
 
 /**

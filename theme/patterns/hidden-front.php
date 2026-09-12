@@ -15,8 +15,8 @@
 
 <!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"left":"var:preset|spacing|50"}}}} -->
 <div class="wp-block-columns alignwide"><!-- wp:column {"width":"50%"} -->
-<div class="wp-block-column" style="flex-basis:50%"><!-- wp:paragraph {"style":{"typography":{"fontSize":"clamp(1.25rem, 2vw, 1.75rem)","lineHeight":"1.32"}}} -->
-<p style="font-size:clamp(1.25rem, 2vw, 1.75rem);line-height:1.32"><?php esc_html_e( 'We photograph buildings, objects, and food for the people who make them. A small studio, with commissions anywhere a van can reach.', 'xenon' ); ?></p>
+<div class="wp-block-column" style="flex-basis:50%"><!-- wp:paragraph {"style":{"typography":{"lineHeight":"1.32"}},"fontSize":"lead"} -->
+<p class="has-lead-font-size" style="line-height:1.32"><?php esc_html_e( 'We photograph buildings, objects, and food for the people who make them. A small studio, with commissions anywhere a van can reach.', 'xenon' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 

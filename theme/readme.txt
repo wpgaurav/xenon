@@ -56,6 +56,10 @@ To change the words, open Appearance then Editor, go to Templates, and edit Fron
 
 Yes. In the editor sidebar, open the Template setting. Posts can use Project, full-screen cover, Project, sticky details, or Journal entry. Pages can use Page, no title or Blank canvas.
 
+= Which template goes with the full pages? =
+
+The Xenon: Pages patterns open with their own large heading, so give the page the Page, no title template in the editor sidebar. Otherwise the page title prints above the pattern's heading.
+
 = Is there a starting structure for a case study? =
 
 Yes. Create a new post and open the pattern inserter. The Xenon: Post layouts group holds a case study, a photo story, and a journal entry. The Xenon: Project kit group holds each section on its own.

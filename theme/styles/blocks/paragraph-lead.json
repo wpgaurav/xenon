@@ -6,9 +6,9 @@
 	"blockTypes": ["core/paragraph"],
 	"styles": {
 		"typography": {
-			"fontSize": "var:preset|font-size|large",
+			"fontSize": "var:preset|font-size|lead",
 			"letterSpacing": "-0.005em",
-			"lineHeight": "1.4"
+			"lineHeight": "1.32"
 		}
 	}
 }

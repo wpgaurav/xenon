@@ -250,6 +250,12 @@
 					"fluid": { "min": "1.1875rem", "max": "1.375rem" }
 				},
 				{
+					"name": "Lead",
+					"slug": "lead",
+					"size": "1.75rem",
+					"fluid": { "min": "1.25rem", "max": "1.75rem" }
+				},
+				{
 					"name": "Extra Large",
 					"slug": "x-large",
 					"size": "2.25rem",
@@ -550,6 +556,20 @@
 				"typography": {
 					"fontFamily": "var:preset|font-family|fragment-mono",
 					"fontSize": "var:preset|font-size|small"
+				}
+			},
+			"core/read-more": {
+				"elements": {
+					"link": {
+						"color": { "text": "var:preset|color|contrast" },
+						"typography": { "textDecoration": "underline" },
+						":hover": { "color": { "text": "var:preset|color|primary" } }
+					}
+				},
+				"typography": {
+					"fontSize": "var:preset|font-size|small",
+					"fontWeight": "500",
+					"textDecoration": "underline"
 				}
 			},
 			"core/quote": {

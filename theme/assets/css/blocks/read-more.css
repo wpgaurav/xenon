@@ -1,0 +1,22 @@
+/* Read More matches the theme's text links: underlined, with an arrow that
+   nudges on hover. The arrow is decoration and carries empty alternative
+   text where the browser supports it. */
+.wp-block-read-more {
+	text-decoration: underline;
+	text-decoration-thickness: 1px;
+	text-underline-offset: 0.2em;
+}
+
+.wp-block-read-more::after {
+	content: "\2192";
+	content: "\2192" / "";
+	display: inline-block;
+	margin-inline-start: 0.35em;
+	text-decoration: none;
+	transition: transform var(--wp--custom--transition);
+}
+
+.wp-block-read-more:hover::after,
+.wp-block-read-more:focus-visible::after {
+	transform: translateX(0.2em);
+}

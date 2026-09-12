@@ -163,6 +163,12 @@ textarea {
 	padding-right: 0;
 }
 
+/* Core rules a table's head and foot with 3px lines, the only heavy lines
+   in a hairline design. The cells' own hairlines take over. */
+.wp-block-table :is(thead, tfoot) {
+	border: 0;
+}
+
 .wp-block-table table thead :is(td, th) {
 	color: var(--wp--preset--color--contrast-2);
 	font-family: var(--wp--preset--font-family--fragment-mono);
