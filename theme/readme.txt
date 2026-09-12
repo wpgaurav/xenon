@@ -4,7 +4,7 @@ Contributors: gauravtiwari
 Requires at least: 7.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.1.1
+Stable tag: 0.2.0
 License: GNU General Public License v2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Tags: portfolio, photography, one-column, two-columns, grid-layout, block-patterns, block-styles, custom-colors, custom-logo, custom-menu, editor-style, featured-images, full-site-editing, full-width-template, style-variations, sticky-post, template-editing, threaded-comments, translation-ready, wide-blocks
@@ -73,6 +73,9 @@ Yes. Open the Site Editor, go to Styles then Typography, and pick any font from 
 No. Every template, part, and pattern uses core blocks only.
 
 == Changelog ==
+
+= 0.2.0 =
+* The phone menu's full-screen sheet has its padding back, so the close button and the links no longer touch the edge of the screen.
 
 = 0.1.0 =
 * Initial release: 13 templates, 8 template parts, 49 patterns, five designs, four headline presets, four section styles, and bundled Archivo and Fragment Mono.
