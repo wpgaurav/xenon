@@ -40,25 +40,24 @@ Patterns speak one vocabulary, so every design restyles them.
 
 ## Installing from this repository
 
-The theme is the `theme/` directory.
+The theme is the `theme/` directory. The repository root holds the license and this file.
 
 ```bash
-ln -s "$(pwd)/theme" /path/to/wp-content/themes/xenon
+git clone https://github.com/wpgaurav/xenon.git
+ln -s "$(pwd)/xenon/theme" /path/to/wp-content/themes/xenon
 ```
 
 To build a zip you can upload through the WordPress admin, run the build script from the repository root. It writes `build/xenon-<version>.zip` with a single `xenon` folder inside and checks the layout.
 
 ```bash
-./build.sh
+cd xenon && ./build.sh
 ```
+
+Or download the latest zip from [Releases](https://github.com/wpgaurav/xenon/releases).
 
 ## Accessibility
 
-Every template is checked with axe-core against the WCAG 2.0, 2.1, and 2.2 A and AA rule sets plus best practices, at desktop and phone widths, and has to report zero violations (`docs/a11y.py`). Text sits at 4.5:1 or better and input borders at 3:1 or better in every design, including inside the inverted Flash band, measured by `docs/contrast.py`.
-
-## Design
-
-The design canvas lives in `design/`: home, case study, studio page, phone, the five designs, and the token sheet. The working artboards are `design/canvas/*.dc.html`.
+Every template is checked with axe-core against the WCAG 2.0, 2.1, and 2.2 A and AA rule sets plus best practices, at desktop and phone widths, and has to report zero violations. Text sits at 4.5:1 or better and input borders at 3:1 or better in every design, including inside the inverted Flash band, measured by script.
 
 ## Credits
 
