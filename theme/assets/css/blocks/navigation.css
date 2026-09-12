@@ -17,8 +17,9 @@
 }
 
 /* The phone menu is a full-screen sheet in the page's own colors, with the
-   links set as large as headings. */
-.wp-block-navigation__responsive-container.is-menu-open {
+   links set as large as headings. The selector matches core's specificity so
+   this padding wins on order. */
+.wp-block-navigation__responsive-container.is-menu-open:not(.disable-default-overlay) {
 	background-color: var(--wp--preset--color--base) !important;
 	color: var(--wp--preset--color--contrast) !important;
 	padding: var(--wp--preset--spacing--40) clamp(1.25rem, 4vw, 3.5rem);
