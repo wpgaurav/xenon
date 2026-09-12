@@ -1,0 +1,29 @@
+{
+	"$schema": "https://schemas.wp.org/wp/7.1/theme.json",
+	"version": 3,
+	"title": "Text",
+	"slug": "text",
+	"blockTypes": ["core/button"],
+	"styles": {
+		"color": {
+			"background": "transparent",
+			"text": "var:preset|color|contrast"
+		},
+		"spacing": {
+			"padding": { "top": "0.25rem", "bottom": "0.25rem", "left": "0", "right": "0" }
+		},
+		"typography": { "textDecoration": "underline" },
+		":hover": {
+			"color": {
+				"background": "transparent",
+				"text": "var:preset|color|primary"
+			}
+		},
+		":focus": {
+			"color": {
+				"background": "transparent",
+				"text": "var:preset|color|primary"
+			}
+		}
+	}
+}

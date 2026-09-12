@@ -1,0 +1,17 @@
+/* Text button: a link with an arrow that nudges on hover. The arrow is
+   decoration, so the second declaration gives it empty alternative text;
+   browsers that do not understand that syntax keep the first and still
+   show the arrow. */
+.wp-block-button.is-style-text .wp-block-button__link::after {
+	content: "\2192";
+	content: "\2192" / "";
+	display: inline-block;
+	margin-inline-start: 0.35em;
+	text-decoration: none;
+	transition: transform var(--wp--custom--transition);
+}
+
+.wp-block-button.is-style-text .wp-block-button__link:hover::after,
+.wp-block-button.is-style-text .wp-block-button__link:focus-visible::after {
+	transform: translateX(0.2em);
+}

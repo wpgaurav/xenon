@@ -1,0 +1,14 @@
+/* Search: a square field and a square button, side by side. */
+.wp-block-search .wp-block-search__inside-wrapper {
+	gap: 0.5rem;
+}
+
+.wp-block-search .wp-block-search__input {
+	border-radius: 0;
+	min-height: 44px;
+}
+
+.wp-block-search .wp-block-search__button {
+	margin-left: 0;
+	min-height: 44px;
+}

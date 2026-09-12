@@ -1,0 +1,18 @@
+.DS_Store
+node_modules/
+vendor/
+*.log
+__pycache__/
+
+# Build output
+build/
+*.zip
+
+# Local planning, design exploration, tooling, and agent configuration.
+# These stay on the working machine and are not part of the theme.
+PLAN.md
+AGENTS.md
+CLAUDE.md
+.claude/
+docs/
+design/

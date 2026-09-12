@@ -1,0 +1,42 @@
+{
+	"$schema": "https://schemas.wp.org/wp/7.1/theme.json",
+	"version": 3,
+	"title": "Safelight",
+	"settings": {
+		"color": {
+			"duotone": [
+				{ "name": "Darkroom", "slug": "darkroom", "colors": ["#0b0a0a", "#f4eee9"] },
+				{ "name": "Safelight", "slug": "xenon", "colors": ["#1a0805", "#ff5b3a"] }
+			],
+			"palette": [
+				{ "name": "Base", "slug": "base", "color": "#0b0a0a" },
+				{ "name": "Base Raised", "slug": "base-2", "color": "#171312" },
+				{ "name": "Contrast", "slug": "contrast", "color": "#f4eee9" },
+				{ "name": "Contrast Muted", "slug": "contrast-2", "color": "#aaa19b" },
+				{ "name": "Hairline", "slug": "contrast-3", "color": "#3a3230" },
+				{ "name": "Safelight", "slug": "primary", "color": "#ff5b3a" },
+				{ "name": "Safelight Tint", "slug": "primary-tint", "color": "#2a1512" }
+			]
+		}
+	},
+	"styles": {
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|archivo-condensed",
+					"fontWeight": "700",
+					"letterSpacing": "0",
+					"textTransform": "uppercase"
+				}
+			}
+		},
+		"blocks": {
+			"core/pullquote": {
+				"typography": {
+					"fontWeight": "700",
+					"textTransform": "uppercase"
+				}
+			}
+		}
+	}
+}

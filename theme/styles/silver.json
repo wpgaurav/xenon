@@ -1,0 +1,48 @@
+{
+	"$schema": "https://schemas.wp.org/wp/7.1/theme.json",
+	"version": 3,
+	"title": "Silver",
+	"settings": {
+		"color": {
+			"duotone": [
+				{ "name": "Darkroom", "slug": "darkroom", "colors": ["#1b1a18", "#e6e3de"] },
+				{ "name": "Selenium", "slug": "xenon", "colors": ["#2a1414", "#e3cfc8"] }
+			],
+			"palette": [
+				{ "name": "Base", "slug": "base", "color": "#e6e3de" },
+				{ "name": "Base Raised", "slug": "base-2", "color": "#dbd7d0" },
+				{ "name": "Contrast", "slug": "contrast", "color": "#1b1a18" },
+				{ "name": "Contrast Muted", "slug": "contrast-2", "color": "#56524c" },
+				{ "name": "Hairline", "slug": "contrast-3", "color": "#bcb7ae" },
+				{ "name": "Oxblood", "slug": "primary", "color": "#7c2d2d" },
+				{ "name": "Oxblood Tint", "slug": "primary-tint", "color": "#efdcd8" }
+			]
+		}
+	},
+	"styles": {
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|archivo",
+					"fontWeight": "400",
+					"letterSpacing": "-0.03em"
+				}
+			}
+		},
+		"blocks": {
+			"core/pullquote": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|archivo",
+					"fontWeight": "400"
+				}
+			},
+			"core/site-title": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|archivo",
+					"fontWeight": "600",
+					"letterSpacing": "0.03em"
+				}
+			}
+		}
+	}
+}

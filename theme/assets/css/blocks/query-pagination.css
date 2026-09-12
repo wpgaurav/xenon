@@ -1,0 +1,19 @@
+/* Pagination: plain mono links with a hairline above, the current page
+   marked by an underline rather than color alone. */
+.wp-block-query-pagination {
+	border-top: var(--wp--custom--hairline);
+	padding-top: var(--wp--preset--spacing--30);
+}
+
+.wp-block-query-pagination a {
+	text-decoration: none;
+}
+
+.wp-block-query-pagination a:hover {
+	text-decoration: underline;
+}
+
+.wp-block-query-pagination .page-numbers.current {
+	text-decoration: underline;
+	text-underline-offset: 0.3em;
+}

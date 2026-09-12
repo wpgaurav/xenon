@@ -1,0 +1,13 @@
+{
+	"$schema": "https://schemas.wp.org/wp/7.1/theme.json",
+	"version": 3,
+	"title": "Flash",
+	"slug": "section-flash",
+	"blockTypes": ["core/group", "core/columns", "core/column"],
+	"styles": {
+		"color": {
+			"background": "var:preset|color|base",
+			"text": "var:preset|color|contrast"
+		}
+	}
+}

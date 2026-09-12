@@ -1,0 +1,22 @@
+/* Image block styles. Loaded only where an Image block renders. */
+
+/* Flash: the frame brightens a touch on hover, like a strobe firing. */
+.wp-block-image.is-style-flash img {
+	transition: filter var(--wp--custom--transition);
+}
+
+.wp-block-image.is-style-flash:hover img,
+.wp-block-image.is-style-flash:focus-within img {
+	filter: brightness(1.12) contrast(1.03);
+}
+
+/* Mono until hover: black and white until a pointer or focus arrives. */
+.wp-block-image.is-style-mono img {
+	filter: grayscale(1);
+	transition: filter var(--wp--custom--transition);
+}
+
+.wp-block-image.is-style-mono:hover img,
+.wp-block-image.is-style-mono:focus-within img {
+	filter: none;
+}

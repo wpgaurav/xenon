@@ -1,0 +1,13 @@
+{
+	"$schema": "https://schemas.wp.org/wp/7.1/theme.json",
+	"version": 3,
+	"title": "Glow",
+	"slug": "section-glow",
+	"blockTypes": ["core/group", "core/columns", "core/column"],
+	"styles": {
+		"color": {
+			"gradient": "radial-gradient(120% 90% at 50% 0%, var(--wp--preset--color--primary-tint) 0%, var(--wp--preset--color--base) 70%)",
+			"text": "var:preset|color|contrast"
+		}
+	}
+}

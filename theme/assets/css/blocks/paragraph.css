@@ -1,0 +1,32 @@
+/* Status: a mono line with a small lit dot, for "Booking from October" or
+   "Available for commissions". It is the only glow in the theme, and it
+   pulses slowly, like a flash recharging. Reduced motion stops the pulse. */
+p.is-style-status {
+	font-family: var(--wp--preset--font-family--fragment-mono);
+	font-size: var(--wp--preset--font-size--small);
+	line-height: 1.5;
+}
+
+p.is-style-status::before {
+	animation: xenon-recharge 3.2s ease-in-out infinite;
+	background-color: var(--wp--preset--color--primary);
+	border-radius: 50%;
+	box-shadow: 0 0 0.625rem var(--wp--preset--color--primary);
+	content: "";
+	display: inline-block;
+	height: 0.5rem;
+	margin-inline-end: 0.625rem;
+	vertical-align: 0.08em;
+	width: 0.5rem;
+}
+
+@keyframes xenon-recharge {
+	0%,
+	100% {
+		opacity: 1;
+	}
+
+	50% {
+		opacity: 0.4;
+	}
+}

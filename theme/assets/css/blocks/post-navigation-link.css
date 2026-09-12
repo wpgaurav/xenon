@@ -1,0 +1,25 @@
+/* Next project: one large link with an arrow that nudges on hover. The
+   arrow is decoration, so it carries empty alternative text where the
+   browser supports it. */
+.wp-block-post-navigation-link.is-next-project a {
+	text-decoration: none;
+	transition: color var(--wp--custom--transition);
+}
+
+.wp-block-post-navigation-link.is-next-project a::after {
+	content: "\2192";
+	content: "\2192" / "";
+	display: inline-block;
+	margin-inline-start: 0.12em;
+	transition: transform var(--wp--custom--transition);
+}
+
+.wp-block-post-navigation-link.is-next-project a:hover,
+.wp-block-post-navigation-link.is-next-project a:focus-visible {
+	color: var(--wp--preset--color--primary);
+}
+
+.wp-block-post-navigation-link.is-next-project a:hover::after,
+.wp-block-post-navigation-link.is-next-project a:focus-visible::after {
+	transform: translateX(0.1em);
+}

@@ -1,0 +1,16 @@
+/*
+ * Editor-only adjustments. The editor already loads style.css and every
+ * per-block stylesheet, so this file stays nearly empty on purpose.
+ */
+
+/* A sticky column would pin itself inside the editor canvas and cover the
+   blocks below it while you edit, so it scrolls normally there. */
+.editor-styles-wrapper .is-style-sticky {
+	position: static !important;
+}
+
+/* Mono-until-hover images show in color while editing, so you can judge the
+   photograph you are placing. */
+.editor-styles-wrapper .is-style-mono img {
+	filter: none !important;
+}

@@ -1,0 +1,37 @@
+/* Details as a question and answer row: a plus that turns into a minus. */
+.wp-block-details > summary {
+	cursor: pointer;
+	display: flex;
+	font-size: var(--wp--preset--font-size--large);
+	font-weight: 500;
+	gap: 1rem;
+	justify-content: space-between;
+	line-height: 1.35;
+	list-style: none;
+}
+
+.wp-block-details > summary::-webkit-details-marker {
+	display: none;
+}
+
+.wp-block-details > summary::after {
+	color: var(--wp--preset--color--contrast-2);
+	content: "+";
+	content: "+" / "";
+	flex: none;
+	font-family: var(--wp--preset--font-family--fragment-mono);
+}
+
+.wp-block-details[open] > summary::after {
+	content: "\2212";
+	content: "\2212" / "";
+}
+
+.wp-block-details[open] > summary {
+	margin-bottom: var(--wp--preset--spacing--30);
+}
+
+.wp-block-details > :not(summary) {
+	color: var(--wp--preset--color--contrast-2);
+	max-width: 40em;
+}

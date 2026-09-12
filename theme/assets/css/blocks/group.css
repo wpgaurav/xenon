@@ -1,0 +1,10 @@
+/* Sticky column: holds a project's title and facts in view while the
+   photographs scroll past. Only on screens wide enough to have two columns,
+   and clear of the admin bar when one is showing. */
+@media (min-width: 782px) {
+	.wp-block-group.is-style-sticky {
+		align-self: flex-start;
+		position: sticky;
+		top: calc(var(--wp--preset--spacing--50) + var(--wp-admin--admin-bar--height, 0px));
+	}
+}

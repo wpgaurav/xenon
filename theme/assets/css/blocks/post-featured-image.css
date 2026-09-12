@@ -1,0 +1,28 @@
+/* Featured image styles. A whole card reacts, so hovering the title fires
+   the image as well. */
+
+.wp-block-post-featured-image.is-style-flash img {
+	transition: filter var(--wp--custom--transition);
+}
+
+.wp-block-post-featured-image.is-style-flash:hover img,
+.wp-block-post:hover .wp-block-post-featured-image.is-style-flash img,
+.wp-block-post:focus-within .wp-block-post-featured-image.is-style-flash img {
+	filter: brightness(1.12) contrast(1.03);
+}
+
+.wp-block-post-featured-image.is-style-mono img {
+	filter: grayscale(1);
+	transition: filter var(--wp--custom--transition);
+}
+
+.wp-block-post-featured-image.is-style-mono:hover img,
+.wp-block-post:hover .wp-block-post-featured-image.is-style-mono img,
+.wp-block-post:focus-within .wp-block-post-featured-image.is-style-mono img {
+	filter: none;
+}
+
+/* A featured image with no image set still holds its place in a grid. */
+.wp-block-post-featured-image:where(:not(:has(img))) {
+	background-color: var(--wp--preset--color--base-2);
+}
